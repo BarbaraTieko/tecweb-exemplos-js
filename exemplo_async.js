@@ -8,7 +8,7 @@ const headers = {
 }
 
 async function getToken() {
-    return await axios
+    return axios
         .post("https://servidor-exercicios-js.vercel.app/token", { username: "barbaratieko" }, headers)
         .then((response) => response.data.accessToken)
 }
@@ -16,10 +16,10 @@ async function getToken() {
 async function getExercicio(token) {
     // Adicionando token no headers
     headers.headers["Authorization"] = `Bearer ${token}`
-            
-    axios
-        .get("https://servidor-exercicios-js.vercel.app/exercicio", headers_com_token)
-        .then((response) => console.log(response))
+
+    return axios
+        .get("https://servidor-exercicios-js.vercel.app/exercicio", headers)
+        .then((response) => response.data)
 }
 
 async function main() {
