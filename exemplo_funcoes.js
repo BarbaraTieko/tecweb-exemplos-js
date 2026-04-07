@@ -1,21 +1,21 @@
-function soma(a, b){
+function soma1(a, b) {
     return a + b;
 }
 
-soma1 = function (a, b){
-    return a+b;
-} 
+const soma2 = function (a, b) {
+    return a + b;
+}
 
 //arrow function
-soma2 = (a, b) => {
+const soma3 = (a, b) => {
     return a + b;
 }
 
-soma3 = (a, b) => a+b;
+const soma4 = (a, b) => a + b;
 
 
 // função anônima
-(a, b) => a+b;
+(a, b) => a + b;
 
 
 
